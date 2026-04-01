@@ -1,0 +1,21 @@
+@import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", sans-serif;
+  --font-serif: "Lora", serif;
+  --color-warm-50: #faf7f2;
+  --color-warm-100: #f0eadd;
+  --color-warm-200: #e3d5c1;
+  --color-warm-800: #5c4d3c;
+  --color-warm-900: #423629;
+  --color-rose-400: #e8959d;
+  --color-rose-500: #d9777f;
+  --color-rose-600: #c25e66;
+}
+
+body {
+  background-color: var(--color-warm-50);
+  color: var(--color-warm-900);
+  font-family: var(--font-sans);
+}
